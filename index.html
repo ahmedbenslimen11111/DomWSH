@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier d'Achat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 Mon Panier</h1>
+        
+        <div class="cart">
+            <!-- Article 1 -->
+            <div class="cart-item" data-price="25.99">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/100x100/007bff/ffffff?text=Produit+1" alt="Produit 1">
+                </div>
+                <div class="item-details">
+                    <h3>Produit Premium 1</h3>
+                    <p class="item-price">25,99 €</p>
+                </div>
+                <div class="item-quantity">
+                    <button class="qty-btn minus">-</button>
+                    <span class="qty-value">1</span>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="item-total">
+                    <span class="total-price">25,99 €</span>
+                </div>
+                <div class="item-actions">
+                    <button class="btn-heart" aria-label="Aimer">
+                        <span class="heart-icon">♡</span>
+                    </button>
+                    <button class="btn-remove" aria-label="Supprimer">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 2 -->
+            <div class="cart-item" data-price="49.99">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/100x100/28a745/ffffff?text=Produit+2" alt="Produit 2">
+                </div>
+                <div class="item-details">
+                    <h3>Produit Premium 2</h3>
+                    <p class="item-price">49,99 €</p>
+                </div>
+                <div class="item-quantity">
+                    <button class="qty-btn minus">-</button>
+                    <span class="qty-value">2</span>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="item-total">
+                    <span class="total-price">99,98 €</span>
+                </div>
+                <div class="item-actions">
+                    <button class="btn-heart" aria-label="Aimer">
+                        <span class="heart-icon">♡</span>
+                    </button>
+                    <button class="btn-remove" aria-label="Supprimer">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 3 -->
+            <div class="cart-item" data-price="15.50">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/100x100/dc3545/ffffff?text=Produit+3" alt="Produit 3">
+                </div>
+                <div class="item-details">
+                    <h3>Produit Standard</h3>
+                    <p class="item-price">15,50 €</p>
+                </div>
+                <div class="item-quantity">
+                    <button class="qty-btn minus">-</button>
+                    <span class="qty-value">1</span>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="item-total">
+                    <span class="total-price">15,50 €</span>
+                </div>
+                <div class="item-actions">
+                    <button class="btn-heart" aria-label="Aimer">
+                        <span class="heart-icon">♡</span>
+                    </button>
+                    <button class="btn-remove" aria-label="Supprimer">🗑️</button>
+                </div>
+            </div>
+
+            <!-- Article 4 -->
+            <div class="cart-item" data-price="89.99">
+                <div class="item-image">
+                    <img src="https://via.placeholder.com/100x100/6f42c1/ffffff?text=Produit+4" alt="Produit 4">
+                </div>
+                <div class="item-details">
+                    <h3>Produit Deluxe</h3>
+                    <p class="item-price">89,99 €</p>
+                </div>
+                <div class="item-quantity">
+                    <button class="qty-btn minus">-</button>
+                    <span class="qty-value">1</span>
+                    <button class="qty-btn plus">+</button>
+                </div>
+                <div class="item-total">
+                    <span class="total-price">89,99 €</span>
+                </div>
+                <div class="item-actions">
+                    <button class="btn-heart" aria-label="Aimer">
+                        <span class="heart-icon">♡</span>
+                    </button>
+                    <button class="btn-remove" aria-label="Supprimer">🗑️</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <div class="summary-item">
+                <span>Sous-total :</span>
+                <span class="subtotal-amount">231,46 €</span>
+            </div>
+            <div class="summary-item">
+                <span>Livraison :</span>
+                <span class="shipping-amount">5,00 €</span>
+            </div>
+            <div class="summary-item total">
+                <span><strong>Total :</strong></span>
+                <span class="total-amount"><strong>236,46 €</strong></span>
+            </div>
+        </div>
+
+        <button class="checkout-btn">Procéder au paiement</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
